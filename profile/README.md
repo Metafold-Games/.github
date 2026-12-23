@@ -1,8 +1,5 @@
-# Metafold Games
+# Petty Sorcery
 
-Metafold Games is an independent game studio led by Dominik Lussier-Marcotte.
+Petty Sorcery is an independent game studio led by [Domo](https://github.com/ProtoDomo). We make games like **HUDDLE BATTLE** and build the tools we use to develop them.
 
-We build systems-driven games and the production tools around them. Current public focus: HUDDLE BATTLE.
-
-- Website: https://metafoldgames.com/
-- Founder: https://github.com/ProtoDomo
+[pettysorcery.com](https://pettysorcery.com/) · [domo@pettysorcery.com](mailto:domo@pettysorcery.com)
